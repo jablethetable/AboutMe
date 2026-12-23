@@ -1,7 +1,7 @@
-- 👋 Hi, I’m Rimbless
-- 👀 I’m interested in: Legal Maldev
-- 🌱 I’m currently learning: C#
-- 💞️ I’m looking to collaborate on: RATs and/or coding an OS
-- 📫 How to reach me: Element.io, @rimbless:matrix.org
-- 😄 Pronouns: Rimbless, I don't do that odd crud.
-- ⚡ Fun fact: Esperanto is my second language.
+- 👋 Hi, I’m Jable
+- 👀 I’m interested in: Catching fish in the winter
+- 🌱 I’m currently learning: How to catch fish in the winter
+- 💞️ I’m looking to collaborate on: Catching fish in the winter
+- 📫 How to reach me: Uh comments on my posts on here
+- 😄 Pronouns: No
+- ⚡ Fun fact: Jesus can and will save you from your sin 
